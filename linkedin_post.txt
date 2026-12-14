@@ -1,0 +1,13 @@
+🗺️ Geographic Analysis: Sales across Tamil Nadu
+
+I mapped district-wise sales for 12 districts (simulated data) using Python.
+
+🔹 West and North: 68.2% of sales
+🔹 Top districts: Chennai and Coimbatore
+🔹 Recommendation: test a campaign in Madurai to grow the South
+
+My takeaway: look at totals and averages together before comparing regions.
+
+GitHub: [your repo link]
+
+#GeoAnalytics #Python #DataVisualization #DataAnalytics #TamilNadu #BTech #AIandDS

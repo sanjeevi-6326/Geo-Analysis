@@ -1,0 +1,13 @@
+district,region,lat,lon,sales_lakh
+Chennai,North,13.08,80.27,87.5
+Chengalpattu,North,12.69,79.98,42.3
+Vellore,North,12.92,79.13,29.1
+Salem,West,11.66,78.15,37.7
+Coimbatore,West,11.02,76.96,62.6
+Erode,West,11.34,77.72,32.0
+Tiruppur,West,11.11,77.34,49.5
+Tiruchirappalli,Central,10.79,78.7,43.6
+Thanjavur,Central,10.79,79.14,25.9
+Madurai,South,9.93,78.12,42.2
+Tirunelveli,South,8.71,77.76,26.3
+Thoothukudi,South,8.76,78.13,20.5
